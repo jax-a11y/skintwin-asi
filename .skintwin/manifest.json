@@ -1,0 +1,30 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jax-a11y/skintwin-ecosystem-design/main/schemas/ecosystem-manifest.schema.json",
+  "manifestVersion": "1.0",
+  "github": "jax-a11y/skintwin-asi",
+  "layer": "commerce-runtime",
+  "role": "shopify-app",
+  "description": "Shopify embedded admin app (Next.js 15 + Polaris): ASI cognitive workbench for merchants \u2014 INCI/ingredient analysis, skin profiles, recommendations inside Shopify admin.",
+  "designAlias": "skintwin-asi (Shopify App Service)",
+  "gatewayPrefix": null,
+  "provides": [],
+  "consumes": [
+    "cognitive-api",
+    "integration-api",
+    "alchemist-engine-spec"
+  ],
+  "events": {
+    "publishes": [],
+    "subscribes": [
+      "product.updated",
+      "inventory.updated"
+    ]
+  },
+  "ci": {
+    "workflows": [
+      "ci.yml (type-check, ESLint, Next build)"
+    ],
+    "usesReusable": false
+  },
+  "registry": "https://github.com/jax-a11y/skintwin-ecosystem-design/blob/main/registry/ecosystem.json"
+}

@@ -232,6 +232,11 @@ This project integrates concepts from:
 
 For questions and support, please open an issue on GitHub or contact the development team.
 
+## Ecosystem
+
+This repository is part of the [SkinTwin-AI ecosystem](https://github.com/jax-a11y/skintwin-ecosystem-design) (layer: **commerce-runtime**, role: **shopify-app**).
+See [ECOSYSTEM.md](./ECOSYSTEM.md) for the contracts and events this app consumes, and the ecosystem hub for the full registry.
+
 ---
 
 **SkinTwin-ASI**: Where cognitive science meets beauty-tech innovation.
